@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sentient Shadow AI</title>
+<style>
+body { margin: 0; background: #000; overflow: hidden; font-family: 'Courier New', monospace; }
+canvas { position: absolute; top: 0; left: 0; }
+video { display: none; }
+#ui {
+position: absolute; top: 20px; left: 20px;
+color: #0f0; z-index: 10; background: rgba(0,0,0,0.8); padding: 15px;
+border-left: 3px solid #0f0; pointer-events: none;
+}
+#btn-start {
+position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+padding: 20px 40px; background: #0f0; border: none; cursor: pointer;
+font-weight: bold; letter-spacing: 2px;
+}
+</style>
+</head>
+<body>
+<button id="btn-start">INITIALIZE NEURAL LINK</button>
+<div id="ui" style="display:none;">
+SYSTEM_STATUS: ONLINE<br>
+MOOD_CORE: <span id="mood">SCANNING</span><br>
+AUDIO_AMP: <span id="amp">0</span>
+</div>
+<video id="video" autoplay muted playsinline></video>
+<canvas id="canvas"></canvas>
